@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://esrnu8jvsg7k"]
+
+[ext_resource type="Texture2D" uid="uid://23khshthv2os" path="res://settings mario.png" id="1_bvb5x"]
+
+[node name="Settings" type="Node2D" unique_id=1201033659]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2031077196]
+offset_right = 1150.0
+offset_bottom = 645.0
+texture = ExtResource("1_bvb5x")
+expand_mode = 1

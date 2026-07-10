@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://b3easukkvtb8h"]
+
+[ext_resource type="Texture2D" uid="uid://cx5fduno1iojt" path="res://mario.jpg" id="1_4quuv"]
+
+[node name="level_scene" type="Node2D" unique_id=12714089]
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1420596845]
+offset_right = 1148.0
+offset_bottom = 649.0
+texture = ExtResource("1_4quuv")
+expand_mode = 1
